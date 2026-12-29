@@ -2,6 +2,14 @@
 
 A Java-based retirement planning utility built with Spring Boot. This project provides mathematical tools to calculate drawdown scenarios, helping users understand how long their savings will last, how much they need to start with, or what their sustainable withdrawal rate is.
 
+## Disclaimer
+
+Retirement Maths and its calculators are provided for general information and educational purposes only. They are intended to illustrate possible scenarios and do not constitute personal financial, investment, legal, or tax advice, or a recommendation to take any particular action.
+
+Calculations and simulation results depend on the assumptions, data, and inputs used. They are estimates for illustration, not forecasts or guarantees of future results, and may not reflect your individual circumstances. Historical data is not a reliable indicator of future performance. Check that the assumptions and results are appropriate for your situation before relying on them.
+
+Consider seeking independent advice from a suitably qualified financial, legal, or tax professional before making decisions. The project is provided without warranties as to accuracy, completeness, or suitability and, to the extent permitted by law, its contributors accept no liability for loss arising from use of or reliance on the project or its results. External links are provided for convenience; their inclusion does not imply endorsement, and linked sites have their own terms and notices.
+
 ## Features
 
 The core logic is contained in the `Drawdown` class, which implements the following formulas:
